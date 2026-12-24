@@ -10,6 +10,14 @@
 
 A two-page academic CV for doctoral students and early-career researchers in law and economics. Lists education, academic posts, teaching, invited talks, voluntary work, computer and language skills, with dates in a left column and small-caps headings.
 
+## Who this is for
+
+Students and graduates of ETH Zurich Law and Economics Academic writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+ETH Zurich Law and Economics Academic resume template, ETH Zurich Law and Economics Academic resume, ETH Zurich Law and Economics Academic CV, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
